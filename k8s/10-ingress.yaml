@@ -10,7 +10,7 @@ metadata:
 
 spec:
   rules:
-  - host: "public-ip-address.nip.io"
+  - host: "3.129.195.76.nip.io"
     http:
       paths:
       - path: /

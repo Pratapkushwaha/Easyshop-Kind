@@ -8,7 +8,7 @@ metadata:
 data:
   MONGODB_URI: "mongodb://mongodb-service:27017/easyshop"
   NODE_ENV: "production"
-  NEXT_PUBLIC_API_URL: "http://-|instance-ip|-/api" # Replace with actual instance IP or domain
-  NEXTAUTH_URL: "http://-|instance-ip|-/api/auth" # Replace with actual instance IP or domain
-  JWT_SECRET: "e5e425764a34a2117ec2028bd53d6f1388e7b90aeae9fa7735f2469ea3a6cc8c"
-  NEXTAUTH_SECRET: "HmaFjYZ2jbUK7Ef+wZrBiJei4ZNGBAJ5IdiOGAyQegw="
+  NEXT_PUBLIC_API_URL: "http://3.129.195.76/api" # Replace with actual instance IP or domain
+  NEXTAUTH_URL: "http://3.129.195.76/api/auth" # Replace with actual instance IP or domain
+  JWT_SECRET: "1e294d05bac4c9b8ca039ce9907a5da537684d6988e7f5e1965c8591b730a147"
+  NEXTAUTH_SECRET: "l8t/z1awco05rSmfj4OjlNF99M+t6XKWLPfuCi7ss5A="

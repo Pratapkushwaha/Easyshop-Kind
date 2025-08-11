@@ -10,7 +10,7 @@ spec:
     spec:
       containers:
       - name: migration
-        image: adityagaikwad888/easy-shop-app-migration:latest
+        image: pratapkushwaha/easy-shop-app-migration:latest
         imagePullPolicy: Always
         env:
         - name: MONGODB_URI
